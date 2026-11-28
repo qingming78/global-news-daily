@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:43:35+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 6,
+      "category": "AI科技",
+      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+      "person_name": "Andy Jassy",
+      "person_role": "亚马逊 CEO",
+      "thinking_question": "第三方购物 AI 代理（如 Meta 的 Muse）究竟会不会侵蚀亚马逊的广告业务和与消费者的直接关系？",
+      "core_judgment": "我认为：目前通过外部购物代理完成购买的顾客还很少，所以这类代理对亚马逊广告业务的冲击暂时有限。",
+      "reasoning": [
+        "我认为目前通过外部购物代理完成购买的顾客还很少，所以冲击暂时有限。",
+        "我看到谈判的关键分歧在搜索结果如何呈现、广告如何处理。",
+        "我担心第三方购物代理会削弱亚马逊与消费者的直接关系。",
+        "我担心代理下错单或出问题时，最终由亚马逊面对不满的顾客和卖家。",
+        "我可能是在等 Muse 成熟之后再考虑把它接入我们的市场。",
+        "任何协议都需要我和 Meta 的 CEO 批准，所以我会谨慎推进。"
+      ],
+      "key_quote": "In October, Amazon CEO Andy Jassy argued that few customers were making purchases through outside shopping agents.",
+      "background": "两个月前，Muse 用户在亚马逊结账时遇到报错、无法购买商品；如今亚马逊与 Meta 据报已就允许 Muse 直接接入亚马逊商店进行多轮谈判。",
+      "watch_next": "看他是否会在谈判中就搜索结果呈现与广告处理方式松口，并最终批准这项协议。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+          "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "我注意到外界很关心 Muse 这类第三方购物代理会不会动摇我们的生意，尤其是广告。就我目前看到的情况而言，通过外部购物代理下单的顾客还很少，这一点我在十月就公开讲过。既然实际发生的购买量还这么小，我就不会轻易把它当成已经成型的威胁，也不会因为担心就立刻把大门关死。\n\n但我也清楚，真正需要盯住的是两件事：搜索结果的呈现方式，以及广告怎么处理。这两点正是我们和 Meta 谈判中仍在讨论的关键问题。第三方购物代理如果直接替用户完成搜索和下单，那它站在什么位置展示商品、把哪些商品排到前面，就会影响我们广告业务赖以运转的逻辑。这不是小事，所以我更愿意先把规则谈清楚，而不是先放行再补救。\n\n还有一个我担心的层面：如果 Muse 下错了单，或者在购买过程中弄出问题，最后面对不满的顾客和不满的卖家的是我们亚马逊。顾客不会去分辨这是哪个代理出的错，他们只会觉得在亚马逊这儿没买好。所以在这类代理还不够成熟的时候，等一等、看一看，是有道理的。\n\n另外， executives 里也有人担心，第三方购物代理可能削弱我们和消费者之间的直接关系。这个顾虑我认同——我们和顾客的联系是我们最看重的东西之一。所以任何协议都不会是随手签的，按报道的说法，最终还得我和 Meta 的 CEO 都点头才行。"
+    }
+  ],
+  "format": "daily-thinker"
+}
