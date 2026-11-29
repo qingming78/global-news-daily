@@ -1,44 +1,47 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T06:43:35+08:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:03:42+08:00",
   "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
   "sample": false,
   "stories": [
     {
-      "rank": 6,
-      "category": "AI科技",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "person_name": "Andy Jassy",
-      "person_role": "亚马逊 CEO",
-      "thinking_question": "第三方购物 AI 代理（如 Meta 的 Muse）究竟会不会侵蚀亚马逊的广告业务和与消费者的直接关系？",
-      "core_judgment": "我认为：目前通过外部购物代理完成购买的顾客还很少，所以这类代理对亚马逊广告业务的冲击暂时有限。",
+      "rank": 7,
+      "category": "科学气候",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not…",
+      "person_name": "John Curry",
+      "person_role": "巴斯泉大学网络安全专家",
+      "thinking_question": "DWP 关闭线上服务，究竟是因为系统里已经进了黑客，还是只是预防性措施？",
+      "core_judgment": "我认为：DWP 几乎可以肯定已经检测到黑客活动，才关掉系统以阻止数据被窃取；一旦发现黑客已进入系统内部，最该做的就是先把前门关上。",
       "reasoning": [
-        "我认为目前通过外部购物代理完成购买的顾客还很少，所以冲击暂时有限。",
-        "我看到谈判的关键分歧在搜索结果如何呈现、广告如何处理。",
-        "我担心第三方购物代理会削弱亚马逊与消费者的直接关系。",
-        "我担心代理下错单或出问题时，最终由亚马逊面对不满的顾客和卖家。",
-        "我可能是在等 Muse 成熟之后再考虑把它接入我们的市场。",
-        "任何协议都需要我和 Meta 的 CEO 批准，所以我会谨慎推进。"
+        "我认为 DWP 几乎可以肯定检测到了黑客活动，才会采取关停动作。",
+        "我认为发现黑客已进入系统内部时，最该做的就是先把前门关上。",
+        "我认为政府可能故意只释放有限信息，以把敌人蒙在鼓里。",
+        "我认为不向可能的攻击者透露正在进行的加固工作，本身就是防御的一部分。"
       ],
-      "key_quote": "In October, Amazon CEO Andy Jassy argued that few customers were making purchases through outside shopping agents.",
-      "background": "两个月前，Muse 用户在亚马逊结账时遇到报错、无法购买商品；如今亚马逊与 Meta 据报已就允许 Muse 直接接入亚马逊商店进行多轮谈判。",
-      "watch_next": "看他是否会在谈判中就搜索结果呈现与广告处理方式松口，并最终批准这项协议。",
+      "key_quote": "Curry said if the DWP had discovered hackers inside its computer systems, then the \"best thing to do is slam the front door shut\".",
+      "background": "DWP 因一起“网络事件”在周四深夜关闭了线上养老金与福利服务，政府未排除遭黑客攻击的可能，并正与 GCHQ 下属机构联合调查。",
+      "watch_next": "看他是否会在后续采访中进一步说明 DWP 系统被入侵的具体迹象与判断依据。",
       "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
       "sources": [
         {
-          "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-          "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
+          "title": "Pensions and benefits services still down after 'cyber incident'",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "images": [
         {
-          "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
           "caption": null,
+          "credit": "图片来源：BBC 科技"
+        },
+        {
+          "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
+          "caption": "A man walking past the Department for Work and Pensions",
           "credit": "图片来源：原文配图"
         }
       ],
-      "first_person": "我注意到外界很关心 Muse 这类第三方购物代理会不会动摇我们的生意，尤其是广告。就我目前看到的情况而言，通过外部购物代理下单的顾客还很少，这一点我在十月就公开讲过。既然实际发生的购买量还这么小，我就不会轻易把它当成已经成型的威胁，也不会因为担心就立刻把大门关死。\n\n但我也清楚，真正需要盯住的是两件事：搜索结果的呈现方式，以及广告怎么处理。这两点正是我们和 Meta 谈判中仍在讨论的关键问题。第三方购物代理如果直接替用户完成搜索和下单，那它站在什么位置展示商品、把哪些商品排到前面，就会影响我们广告业务赖以运转的逻辑。这不是小事，所以我更愿意先把规则谈清楚，而不是先放行再补救。\n\n还有一个我担心的层面：如果 Muse 下错了单，或者在购买过程中弄出问题，最后面对不满的顾客和不满的卖家的是我们亚马逊。顾客不会去分辨这是哪个代理出的错，他们只会觉得在亚马逊这儿没买好。所以在这类代理还不够成熟的时候，等一等、看一看，是有道理的。\n\n另外， executives 里也有人担心，第三方购物代理可能削弱我们和消费者之间的直接关系。这个顾虑我认同——我们和顾客的联系是我们最看重的东西之一。所以任何协议都不会是随手签的，按报道的说法，最终还得我和 Meta 的 CEO 都点头才行。"
+      "first_person": "在我看来，DWP 这次几乎可以肯定是在自己的系统里检测到了黑客活动，然后才把系统关掉的。这个判断不是凭空来的：一个部门不会无缘无故把面向公众的服务全部下线，这种动作本身就说明他们发现了什么，而且担心数据正在被拿走。\n\n如果确实发现黑客已经进入了计算机系统内部，那最该做的事情就是把前门关上。这不是过度反应，而是止损——你先把入口封死，才能谈得上后面去查、去清、去恢复。很多人会觉得关掉服务代价太大，但比起敏感数据被窃取，这个代价是必须付的。\n\n还有一点我觉得值得注意：政府在这类事件里可能故意只放出有限的信息。这不是遮掩，而是为了把敌人蒙在鼓里——不让可能的攻击者从公开表态里得到任何提示，知道我们正在做什么、正在加固哪些敏感系统。信息放得越少，对方越难判断自己的处境。\n\n所以我看这件事，重点不在于政府说了多少，而在于他们做了什么：下线、调查、与国家安全机构合作。这些动作组合起来，指向的就是一次真实的入侵尝试，而不是一次普通的系统故障。"
     }
   ],
   "format": "daily-thinker"
