@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T22:23:56+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "person_name": "Assaf Elovic",
+      "person_role": "Ora 联合创始人兼 CEO",
+      "thinking_question": "当 AI 智能体代替人上网办事时，网站本身该如何为智能体做好准备，而不是让它们模仿人类去点击和浏览？",
+      "core_judgment": "我认为：智能体为了像人一样使用为人类设计的网站，要付出高昂的“智能体税”，网站必须专门为智能体优化；而随着模型使用工具和多步推理的能力增强，AEO（答案引擎优化）几年内会消亡。",
+      "reasoning": [
+        "我认为智能体模仿人类浏览网页会带来缓慢、昂贵且不可靠的额外步骤，我称之为“智能体税”。",
+        "我们的内部研究发现，智能体在为人设计的网站上导航消耗的 token 可达优化网站的 45 倍。",
+        "我在 Tavily 时亲眼看到，智能体能在网上找到信息，却常常用不了它们发现的服务。",
+        "企业不必重建网站，只要用我们的工具评分并改造现有服务，就能让智能体顺畅使用。",
+        "MongoDB 的案例显示，智能体推荐增加 25%、智能体带来的注册和产品使用转化增加 270%。",
+        "随着 AI 模型使用工具和多步推理能力增强，我认为 AEO 在未来几年会消亡。"
+      ],
+      "key_quote": "“My argument is that AEO is going to be dead over the next few years,” Elovic said.",
+      "background": "Ora 是一家总部位于旧金山的初创公司，完成 7500 万美元融资（Sequoia 和 Index 领投种子轮，Bessemer 领投 A 轮），投后估值 4.35 亿美元，致力于让网站为 AI 智能体做好准备。",
+      "watch_next": "看他如何推进与 Google、Anthropic、OpenAI、Stripe、Auth0、Cloudflare 的标准合作，并扩大付费企业客户规模。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "我过去十年一直痴迷于一件事：怎么让机器对人来说更好用。而 Ora 第一次让我去看这个等式的另一面——不是机器如何服务人，而是网站如何服务机器。现在的情况是，几十年来在线服务都是围绕人怎么浏览、怎么发现商品、怎么下单来设计的。可 AI 智能体正在接手这些任务，它们却常常不得不模仿人的行为：打开浏览器、点按钮、翻网页。即使智能体完全知道用户想要什么，这些多余步骤也会让本来简单的任务变得缓慢、昂贵、不可靠。我把这种低效叫做“智能体税”。\n\n这不是一个抽象的说法。我们内部的研究发现，智能体在为人设计的网站上导航，消耗的 token 可以是使用为智能体优化过的网站时的 45 倍。智能体要花掉大量算力和 token，仅仅是为了像人一样完成任务。这个问题我在 Tavily 时亲眼见过——那是我联合创办的、后来被 Nebius 收购的面向 AI 智能体的搜索引擎。Tavily 帮智能体在网上找到信息，但它们找到服务之后，往往用不起来。\n\n所以 Ora 想做的事，是让企业不必重建网站就能把现有服务改造成智能体可用的。企业把网址输入我们的在线工具，就能得到一个分数，衡量 AI 智能体使用其服务的顺畅程度，同时得到哪些地方需要改进的反馈。对企业客户，我们还会根据他们的目标提供基准，比如提升注册量，或者让智能体更快找到准确信息。我们还会监测进来的智能体流量，随着 AI 模型和协议演进自动改善智能体的体验。\n\n我看到的效果是真实的。MongoDB 开始和我们合作后，AI 智能体给出的推荐增加了 25%，智能体带来的注册和产品使用转化增加了 270%。成立六个月，我们已经有几十家付费客户，包括 MongoDB 和 Vercel，并且已经在产生收入；超过 16 万家企业多次使用我们的评分工具来评估和改进自己的服务对智能体的可用性。我们也在和 Google、Anthropic、OpenAI 一起研究智能体与在线服务交互的标准，和 Stripe、Auth0 等公司合作建立企业可以采用的通用标准，还与 Cloudflare 合作——它帮助企业管理哪些智能体可以访问自己的网站，而我们专注于智能体被放进来之后发生的事。\n\n至于现在很热的 AEO，也就是让企业在 AI 生成的回答里更容易被看到，我的观点很明确：AEO 在未来几年会死掉。理由是 AI 模型使用工具、进行多步推理的能力在进步。眼下我仍然认为 Ora 和 Profound 这类帮企业被 AI 发现的公司是互补的，因为我们关注的是智能体到达企业网站之后发生的事。"
+    }
+  ],
+  "format": "daily-thinker"
+}
