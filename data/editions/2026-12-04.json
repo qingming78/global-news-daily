@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T02:44:27+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect i…",
+      "person_name": "Jensen Huang",
+      "person_role": "英伟达 CEO",
+      "thinking_question": "英伟达为什么在2025年6月停止向马来西亚数据中心运营商 Megaspeed 供应 AI 芯片，以及这一决定由谁做出、是否上报了美国商务部？",
+      "core_judgment": "我认为：英伟达之所以对 Megaspeed 断供，是因为对方不愿让我们检查部分设备，这让我们怀疑芯片可能被转运；把 Megaspeed 列入禁运名单是总法律顾问 Tim Teter 的决定，我本人是事后才得知的。",
+      "reasoning": [
+        "Megaspeed 收到的是装有英伟达芯片的计算机，这些机器有时放在箱子里等待部署。",
+        "我们得到的印象是 Megaspeed 出于某种原因不想让我们查看其中一些箱子。",
+        "当 Tim Teter 了解到这一情况后，就把 Megaspeed 放进了禁运名单。",
+        "我是后来才知道 Megaspeed 状态变化的，具体时间记不清，是 Teter 告诉我的。",
+        "我无法确定英伟达是否就 Megaspeed 的担忧通知了美国商务部，但承诺调查后告知委员会。"
+      ],
+      "key_quote": "“At some point…we got the impression [Megaspeed] did not want us to look at some of the boxes for whatever reason,”",
+      "background": "英伟达于2025年6月停止向马来西亚数据中心运营商 Megaspeed 供应 AI 芯片，原因是担心芯片被走私到中国；Megaspeed 正处于针对英伟达 CEO Jensen Huang 是否知晓芯片转运至中国的调查中心。",
+      "watch_next": "看他是否兑现承诺，调查并告知参议院银行委员会英伟达何时通知了美国商务部。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+          "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "我在参议院银行委员会的听证会上把这件事讲清楚了：2025年6月，我们停止向马来西亚的数据中心运营商 Megaspeed 供应 AI 芯片。原因并不复杂——Megaspeed 收到的是装有英伟达芯片的计算机，这些机器有时就放在箱子里等待部署。到了某个时候，我们得到的印象是，他们出于某种原因不想让我们查看其中一些箱子。对英伟达来说，这是一个必须认真对待的信号，因为我们担心芯片被走私到中国。\n\n我要说明的是，做出把 Megaspeed 列入禁运名单这一决定的人不是我，而是我们的总法律顾问 Tim Teter。当他了解到这一情况后，就把 Megaspeed 放进了禁运名单。我是后来才知道 Megaspeed 状态发生变化的，具体什么时候得知我已经记不清了，是 Teter 告诉我的。\n\n关于是否就我们对 Megaspeed 的担忧通知了美国商务部，我在听证会上无法给出确定答案。我承诺会去调查，并在英伟达通知商务部之后告知委员会。\n\n我也承认，我与 Megaspeed 前高管 Alice Huang 有过一段婚外情，美国官员认为她是一名中国间谍。这件事正处在针对我是否知晓芯片被转运至中国的调查中心。"
+    }
+  ],
+  "format": "daily-thinker"
+}

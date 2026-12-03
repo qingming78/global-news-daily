@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-04",
+    "person_name": "Jensen Huang",
+    "person_role": "英伟达 CEO",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "category": "AI科技",
+    "core_judgment": "我认为：英伟达之所以对 Megaspeed 断供，是因为对方不愿让我们检查部分设备，这让我们怀疑芯片可能被转运；把 Megaspeed 列入禁运名单是总法律顾问 Tim Teter 的决定，我本人是事后才得知的。"
+  },
+  {
     "date": "2026-12-02",
     "person_name": "Assaf Elovic",
     "person_role": "Ora 联合创始人兼 CEO",
