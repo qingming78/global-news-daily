@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:48:10+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "person_name": "Jensen Huang",
+      "person_role": "英伟达 CEO",
+      "thinking_question": "在国会作证时，如何解释英伟达 GPU 流向中国、新加坡收入报告、自己的安全许可和复职经过，才能把问题控制住？",
+      "core_judgment": "我认为：英伟达完全遵守出口管制，但 GPU 的保管链很大很复杂——我们卖给电脑公司，他们再卖给数据中心和云服务商，所以很难说清芯片最终去了哪里；至于与 Alice Huang 的关系，我的律师建议我不需要上报。",
+      "reasoning": [
+        "我认为英伟达完全遵守出口管制，所以问题不在我们是否违规，而在供应链太复杂。",
+        "我们卖给电脑公司，他们再卖给数据中心和云服务商，这条链很大很复杂，因此我无法说清每块 GPU 的最终去向。",
+        "新加坡只是集中开票的地点，产品几乎总是运往别处，所以我不认为收入披露有问题。",
+        "我的律师建议我不需要上报与 Alice Huang 的关系，所以我按律师意见行事。",
+        "司法部不认为我是安全风险，特朗普总统也这么说，因此我不认为安全许可应该被撤销。",
+        "FBI 和国土安全部没有就芯片走私问询过我，英伟达也没有被要求交出记录，所以我不认为存在针对我的调查。"
+      ],
+      "key_quote": "Even though we comply fully with export control, we sell [chips] to computer companies. We require that they fully comply with export control, but then they sell those computers to data centers. Some of them are just data centers, and some of them are cloud service providers. That supply chain is fairly large and complex.",
+      "background": "英伟达 Blackwell 芯片在出口禁令下仍流入中国，黄仁勋就此到国会作证；听证还涉及新加坡收入报告、他的安全许可，以及特朗普干预下他复职的经过。",
+      "watch_next": "看黄仁勋的团队是否按承诺向参议院提供新加坡、马来西亚等东南亚销售与出货的完整账目，以及他本人和律师如何应对后续的传票与听证。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "我知道这次到国会作证不会轻松，但我原本以为可以把事情讲清楚：英伟达在出口管制上是合规的，问题出在供应链本身。参议员问我 Blackwell 芯片怎么到了中国，我的回答是，我们卖给电脑公司，要求他们完全遵守出口管制，然后他们再把电脑卖给数据中心，有些是普通数据中心，有些是云服务商。这条供应链相当大、相当复杂。我说的是实情，我们确实不掌握每一块 GPU 最终落在哪里。\n\n关于新加坡的收入，我们过去在财报里解释过，用新加坡集中开票，产品几乎总是运往别处；2025 年 8 月之后我们不再单独披露新加坡销售。现在议员们怀疑这些销售被转到了中国，蒂姆·斯科特参议员要我们提供在新加坡、马来西亚和其他东南亚国家销售或运送芯片的完整账目，我的回答是，我的团队很乐意配合。\n\n安全许可这件事，参议员科尔特斯·马斯托追问时，我确实不太确定自己是否收到过关于上报义务的简报。后来我说，我的律师建议我不需要报告那段关系。但显然不是所有人都同意这个判断。至于我的安全许可是否被撤销，我也不太确定；早期报道说许可仍然有效，特朗普总统本人也说没有遗留的国家安全担忧。\n\n最敏感的是复职的经过。特朗普总统直接干预，理由是司法部不认为我是安全风险，但司法部怎么得出这个结论，从来不清楚。沃伦参议员问，FBI 或国土安全部有没有就芯片走私问询过我——没有；英伟达有没有被要求交出记录——也没有。这些问题我回答不了全部，因为我不是唯一能回答的人。我能说的是，我们配合，我们合规，但供应链的复杂性和这些记录上的空白，恐怕会让国会继续追下去。"
+    }
+  ],
+  "format": "daily-thinker"
+}

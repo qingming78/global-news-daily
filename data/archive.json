@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-05",
+    "person_name": "Jensen Huang",
+    "person_role": "英伟达 CEO",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "category": "AI科技",
+    "core_judgment": "我认为：英伟达完全遵守出口管制，但 GPU 的保管链很大很复杂——我们卖给电脑公司，他们再卖给数据中心和云服务商，所以很难说清芯片最终去了哪里；至于与 Alice Huang 的关系，我的律师建议我不需要上报。"
+  },
+  {
     "date": "2026-12-04",
     "person_name": "Jensen Huang",
     "person_role": "英伟达 CEO",
