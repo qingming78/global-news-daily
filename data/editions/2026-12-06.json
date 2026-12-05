@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:03:50+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "person_name": "Matthew Prince",
+      "person_role": "Cloudflare CEO",
+      "thinking_question": "新发现的密码学弱点到底威胁到什么程度，公众和加密资产是否已经暴露在风险中？",
+      "core_judgment": "我认为：任何使用 RSA 或椭圆曲线密码学的东西都应被视为可能受影响，而且情况比 RSA 2048 被攻破还要糟。",
+      "reasoning": [
+        "我认为任何使用 RSA 或椭圆曲线密码学的东西都可能受影响。",
+        "我认为情况比 RSA 2048 被攻破还要糟。",
+        "我发帖后市场出现抛售，说明人们对加密资产的安全性高度敏感。",
+        "我认为底层数学的弱点需要被正视，而不是被轻描淡写。",
+        "我认为应加快向后量子密码学迁移，因为新标准依赖不同的数学原理。"
+      ],
+      "key_quote": "There are things worse than that.",
+      "background": "NSA 等安全机构就“超级智能”进展对现有密码学的威胁发表声明，多家科技公司随后表态支持向后量子密码学迁移；Cloudflare CEO Matthew Prince 在 X 上的发言引发加密货币市场抛售。",
+      "watch_next": "看他是否会进一步公开或澄清所谓“比 RSA 2048 被攻破更糟”的具体所指，以及 Cloudflare 如何推进后量子密码学迁移。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "我在 X 上发帖，是想让人们正视一件事：不要以为现有的加密体系还稳如泰山。我的判断很直接——任何使用 RSA 或椭圆曲线密码学的东西，都应该被假定为可能受到影响。这不是危言耸听，而是面对新研究时应有的谨慎姿态。\n\n有人问我，RSA 2048 是不是已经被攻破了。我的回答是：还有比那更糟的事情。我没有展开细节，因为细节本身就不该被轻率地摊开，但这句话已经足够说明我的态度——问题不在某一个具体参数上，而在更深的地方。\n\n我发这些，是因为我认为公众和行业需要提前知道风险的方向，而不是等到事情无法收拾才反应过来。当然，我的话引发了市场对加密货币的抛售，交易员担心这些资产会因 AI 网络攻击而变得脆弱。这种连锁反应不是我发帖的本意，但它说明了一件事：大家对现有加密体系的信心其实很脆弱，一有风吹草动就会动摇。\n\n所以我的立场是，与其争论威胁是否迫在眉睫，不如承认底层数学可能一直存在弱点，然后尽快把基础设施迁移到后量子密码学上去。信任不是靠沉默维持的，而是靠系统经受住反复攻击来证明的。"
+    }
+  ],
+  "format": "daily-thinker"
+}

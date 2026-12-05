@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-06",
+    "person_name": "Matthew Prince",
+    "person_role": "Cloudflare CEO",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "category": "AI科技",
+    "core_judgment": "我认为：任何使用 RSA 或椭圆曲线密码学的东西都应被视为可能受影响，而且情况比 RSA 2048 被攻破还要糟。"
+  },
+  {
     "date": "2026-12-05",
     "person_name": "Jensen Huang",
     "person_role": "英伟达 CEO",
