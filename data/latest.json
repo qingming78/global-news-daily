@@ -1,44 +1,43 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:13:02+08:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T13:37:17+08:00",
   "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
   "sample": false,
   "stories": [
     {
-      "rank": 3,
+      "rank": 1,
       "category": "AI科技",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with…",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "person_name": "Jensen Huang",
       "person_role": "英伟达 CEO",
-      "thinking_question": "在参议院质疑英伟达芯片是否被走私流向中国、以及他本人与中国相关人士关系的情况下，他需要回答公司和他自己是否在知情的情况下纵容了芯片外流。",
-      "core_judgment": "我认为：芯片走私确实存在，但英伟达并没有明知客户会转售仍故意出售；芯片生态极其复杂，追踪最终用户非常困难，我愿意与美国政府合作加强管控。",
+      "thinking_question": "如何解释英伟达与中国政府之间那份未公开的协议，以及它与出口管制问题的关联？",
+      "core_judgment": "我认为：英伟达与中国政府之间存在的是一份“非公开协议”，而不是“秘密”——它并非刻意隐藏，只是没有对外公开。",
       "reasoning": [
-        "我承认芯片走私确实存在，但否认英伟达在知情的情况下向可能转售的客户出售芯片。",
-        "芯片生态复杂，追踪最终用户极其困难，因此我反复表示愿意与政府合作。",
-        "我们对 Megaspeed 的调查没有证实芯片转移，但仍在调查近期报道，并已将其列入禁售名单。",
-        "我会通过新的合规岗位、董事会监督委员会、安全措施和 Fleet Intelligence 技术加强管控。",
-        "关于对华芯片销售，我只说以美国政府政策为准，个人支持上一代技术全球竞争。",
-        "我确认了与 Alice Huang 的关系，但不认为她是情报人员，未报告是依据律师建议。"
+        "我认为英伟达与中国政府之间存在的是一份“非公开协议”，而不是“秘密”。",
+        "我认为这份协议源于 2019 年收购 Mellanox 时中国反垄断监管机构提出的非公开条款。",
+        "我认为其中一项条款要求 Mellanox 的关键技术不被转移到美国，以免美国监管机构阻止其出口。",
+        "我看到 DeepSeek 的研究报告写明，他们用 InfiniBand 网卡弥补 H800 芯片的带宽不足。",
+        "我认为美国芯片出口管制体系还存在其他可能更大的漏洞，比如经东南亚远程访问和 GPU 转运。"
       ],
-      "key_quote": "“You don’t have credibility here. I don’t believe a single word that you say,” Ricketts said.",
-      "background": "英伟达 CEO 黄仁勋因芯片可能经走私、第三国中介或远程计算安排流向中国，以及他与 Megaspeed 前高管 Alice Huang 的关系，连续两天在国会接受质询。",
-      "watch_next": "看他与英伟达是否落实所承诺的合规与追踪措施，以及特朗普是否真的放开对黄仁勋和英伟达的调查。",
+      "key_quote": "“a secret — it’s a non-public agreement.”",
+      "background": "英伟达 2019 年以 69 亿美元收购以色列网络设备公司 Mellanox，中国反垄断监管机构以若干非公开条款为条件批准了交易；这些条款如今因可能与出口管制违规相关而受到新的审视。",
+      "watch_next": "看英伟达如何回应 TechCrunch 的置评请求，以及美国监管机构是否会就这份非公开协议展开进一步调查。",
       "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
       "sources": [
         {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
         }
       ],
       "images": [
         {
-          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+          "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
           "caption": null,
           "credit": "图片来源：原文配图"
         }
       ],
-      "first_person": "我承认，芯片走私到中国的情况确实存在，这一点我在听证会上没有回避。但我要说清楚：英伟达从来没有在明知客户会把芯片转走的情况下还故意卖给他们。芯片的生态系统非常复杂，一颗芯片从出厂到最终落到谁手里，中间经过多少层，追踪起来极其困难，这不是一句“你们为什么不管”就能解决的。我反复向参议员们解释这一点，也反复表示，我愿意和美国政府合作，把这件事管得更严。\n\n关于 Megaspeed，我们自己的调查并没有证实芯片被转移，但彭博社最近关于 Megaspeed 及其关联公司的报道，我们仍在调查。2025 年 6 月，我们把 Megaspeed 放进了禁售名单，原因是当时我们感觉他们不想让我们查看某些箱子，具体原因不清楚。Tim Teter 得知后，就把他们列入了禁运名单。至于有没有、什么时候通知商务部，我说不准。接下来我们会加强管控：设立新的合规和情报岗位、成立董事会监督委员会、加强物理和网络安全措施，还有新的 Fleet Intelligence 技术来追踪芯片。\n\n参议员们质疑我的可信度，Ricketts 参议员甚至说他不相信我说的任何一个字。我理解他们的不满，但有些问题我确实记不清了，比如是否向联邦安全官员披露过某些关系、我的安全许可级别，还有我是否说过 GAIN AI 法案“对美国有害”这种话。至于是否应该允许向中国出售 AI 芯片，我的回答是：只有在美国政府认定这是政策的情况下才可以。我个人支持让上一代技术“在全球竞争”，但我不愿点名中国是这些芯片的全球接收方。\n\n关于 Alice Huang，我直接确认了这段关系：2024 年下半年开始，到 2026 年初左右结束，我们是在 2023 年底东南亚一个云客户晚宴上认识的。我不认为她是中国情报人员，我没有向政府报告这段关系，是依据律师的建议；我也没有主动告诉英伟达董事会，直到最近他们才直接问我。她离开 Megaspeed 后，确实和我讨论过到英伟达工作，我还安排团队听她的想法，但团队最终决定不录用她。至于特朗普总统，我否认他的支持带有任何个人利益预期。"
+      "first_person": "面对议员们的追问，我要把这件事说清楚：我们和中国政府之间确实有一份协议，但它的性质是“非公开协议”，而不是“秘密”。这两者不是一回事。所谓秘密，是刻意隐瞒、见不得光；而这份协议只是没有对外公布，它是在正常的监管审批流程中形成的安排。\n\n事情的来龙去脉并不复杂。2019 年我们想收购以色列公司 Mellanox，这家公司做的是基于 InfiniBand 标准的高速网络设备，用来连接 GPU 服务器。我们花了 69 亿美元推进这笔交易。中国反垄断监管机构在审批时提出了条件：除非英伟达同意若干非公开条款，确保中国企业仍能获得这些技术，否则不会放行。其中一项条款尤其关键——Mellanox 的关键技术不会被转移到美国，因为一旦转移到美国，美国监管机构就可能阻止这项网络技术出口到海外。我们接受了这些条件，交易才得以完成。\n\n我理解外界现在为什么盯着这份协议。有报道把 Mellanox 的交易和 DeepSeek 使用 InfiniBand 网络技术联系了起来。DeepSeek 在 2024 年训练 V3 模型时用的是 H800 芯片，这是 H100 的出口获批版本，芯片之间的通信链路更慢，而且这类芯片在 2023 年也被限制对华出口。他们的研究人员自己写了，为了弥补 GPU 之间带宽的不足，每个节点配备了八块 400G InfiniBand CX7 网卡，用扩展能力来缓解带宽缺口。也就是说，不受出口限制的 Mellanox 技术，似乎让中国实验室绕开了对英伟达芯片销售的限制。\n\n但我要指出，美国芯片出口管制体系里的漏洞不止这一处，而且有些漏洞可以说更大。直到上个月，中国实验室还能通过东南亚、尤其是马来西亚的数据中心远程使用最先进的美国芯片。也有报道显示，先进的英伟达 GPU 可能从看似合法的买家那里被转运进了中国的数据中心。上个月还有一项对前沿开源中文大模型的分析发现，其中大多数都带有至少部分使用英伟达先进 GB200 芯片训练的痕迹。所以，把问题全部归到这份非公开协议上，并不符合我看到的全貌。"
     }
   ],
   "format": "daily-thinker"

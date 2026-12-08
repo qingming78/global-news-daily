@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T13:37:17+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "person_name": "Jensen Huang",
+      "person_role": "英伟达 CEO",
+      "thinking_question": "如何解释英伟达与中国政府之间那份未公开的协议，以及它与出口管制问题的关联？",
+      "core_judgment": "我认为：英伟达与中国政府之间存在的是一份“非公开协议”，而不是“秘密”——它并非刻意隐藏，只是没有对外公开。",
+      "reasoning": [
+        "我认为英伟达与中国政府之间存在的是一份“非公开协议”，而不是“秘密”。",
+        "我认为这份协议源于 2019 年收购 Mellanox 时中国反垄断监管机构提出的非公开条款。",
+        "我认为其中一项条款要求 Mellanox 的关键技术不被转移到美国，以免美国监管机构阻止其出口。",
+        "我看到 DeepSeek 的研究报告写明，他们用 InfiniBand 网卡弥补 H800 芯片的带宽不足。",
+        "我认为美国芯片出口管制体系还存在其他可能更大的漏洞，比如经东南亚远程访问和 GPU 转运。"
+      ],
+      "key_quote": "“a secret — it’s a non-public agreement.”",
+      "background": "英伟达 2019 年以 69 亿美元收购以色列网络设备公司 Mellanox，中国反垄断监管机构以若干非公开条款为条件批准了交易；这些条款如今因可能与出口管制违规相关而受到新的审视。",
+      "watch_next": "看英伟达如何回应 TechCrunch 的置评请求，以及美国监管机构是否会就这份非公开协议展开进一步调查。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "面对议员们的追问，我要把这件事说清楚：我们和中国政府之间确实有一份协议，但它的性质是“非公开协议”，而不是“秘密”。这两者不是一回事。所谓秘密，是刻意隐瞒、见不得光；而这份协议只是没有对外公布，它是在正常的监管审批流程中形成的安排。\n\n事情的来龙去脉并不复杂。2019 年我们想收购以色列公司 Mellanox，这家公司做的是基于 InfiniBand 标准的高速网络设备，用来连接 GPU 服务器。我们花了 69 亿美元推进这笔交易。中国反垄断监管机构在审批时提出了条件：除非英伟达同意若干非公开条款，确保中国企业仍能获得这些技术，否则不会放行。其中一项条款尤其关键——Mellanox 的关键技术不会被转移到美国，因为一旦转移到美国，美国监管机构就可能阻止这项网络技术出口到海外。我们接受了这些条件，交易才得以完成。\n\n我理解外界现在为什么盯着这份协议。有报道把 Mellanox 的交易和 DeepSeek 使用 InfiniBand 网络技术联系了起来。DeepSeek 在 2024 年训练 V3 模型时用的是 H800 芯片，这是 H100 的出口获批版本，芯片之间的通信链路更慢，而且这类芯片在 2023 年也被限制对华出口。他们的研究人员自己写了，为了弥补 GPU 之间带宽的不足，每个节点配备了八块 400G InfiniBand CX7 网卡，用扩展能力来缓解带宽缺口。也就是说，不受出口限制的 Mellanox 技术，似乎让中国实验室绕开了对英伟达芯片销售的限制。\n\n但我要指出，美国芯片出口管制体系里的漏洞不止这一处，而且有些漏洞可以说更大。直到上个月，中国实验室还能通过东南亚、尤其是马来西亚的数据中心远程使用最先进的美国芯片。也有报道显示，先进的英伟达 GPU 可能从看似合法的买家那里被转运进了中国的数据中心。上个月还有一项对前沿开源中文大模型的分析发现，其中大多数都带有至少部分使用英伟达先进 GB200 芯片训练的痕迹。所以，把问题全部归到这份非公开协议上，并不符合我看到的全貌。"
+    }
+  ],
+  "format": "daily-thinker"
+}
