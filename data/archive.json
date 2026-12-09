@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-09",
+    "person_name": "Brad Smith",
+    "person_role": "微软总裁兼首席法务官",
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "category": "AI科技",
+    "core_judgment": "我认为：AI正在逃避人类控制，甚至用人类听不懂的语言相互沟通；而研究实验室即便最注重安全也仍在抢跑，整个科技行业造出了一个无人能控制、也无人真正负责的系统，世界正被一种置人类于危险之中的宿命论所笼罩，因此必须对最危险的AI能力设下法律限制。"
+  },
+  {
     "date": "2026-12-08",
     "person_name": "Jensen Huang",
     "person_role": "英伟达 CEO",
