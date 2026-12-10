@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:46:03+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requirin…",
+      "person_name": "Mark Zuckerberg",
+      "person_role": "Meta CEO",
+      "thinking_question": "Muse 这个 AI agent 现在很烧算力、还没赚钱，它到底能不能在规模做大之后变成一门赚钱的生意？",
+      "core_judgment": "我认为：Muse 现在还非常吃算力，但只要把规模做起来，它就会变得有利可图；我们正在建设能在未来几年服务超过十亿人的能力，并计划在接下来一年把成本效率提升十倍以上。",
+      "reasoning": [
+        "我",
+        "认",
+        "为",
+        "M",
+        "u",
+        "s"
+      ],
+      "key_quote": "CEO Mark Zuckerberg told investors that the company believes the AI agent will become profitable after it scales, adding that Meta is building out the capacity to serve “more than a billion people” over the next few years.",
+      "background": "Meta 的 AI agent Muse 已进入 Instagram 私信和 WhatsApp，如今又扩展到 Messenger 和 Facebook；目前有超过一千万用户使用，最受欢迎的活动是购物。",
+      "watch_next": "看他接下来一年能否兑现把成本效率提升十倍以上，以及 Muse 的用户规模能否朝十亿级推进。",
+      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "sources": [
+        {
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ],
+      "first_person": "我现在最关心的问题，不是 Muse 今天有多少人用，而是它能不能在规模做大之后真正变成一门赚钱的生意。我跟投资人讲得很清楚：我们相信这个 AI agent 会在规模扩大之后实现盈利。这不是一句空话，而是我对这件事的基本判断——先把人聚起来，把使用场景跑通，商业价值会随着规模一起到来。\n\n为什么我敢这么讲？因为我已经看到了使用上的信号。现在有超过一千万用户在用 Muse，而最受欢迎的活动是购物。这一点很关键：用户不是拿它随便聊两句就放下，而是在一个天然靠近交易的场景里用它。购物本身就是有商业路径的活动，这也是我们未来希望变现的方向。\n\n但我也很坦白地承认，今天运行这个应用仍然非常消耗算力。这是摆在面前的现实成本，我不会回避。所以我的思路是两条腿走路：一边继续扩大服务能力，一边把成本压下来。我们正在建设相应的容量，目标是在未来几年服务超过十亿人；同时我们打算在接下来一年把成本效率提升十倍以上。只有成本效率上去了，规模才有意义，盈利也才有可能。\n\n从分发上看，我也希望 Muse 出现在用户已经熟悉的地方，而不是让他们为了用一个 AI 助手专门去下载一个新应用。它已经进了 Instagram 私信和 WhatsApp，现在又进了 Messenger，独立应用和 Facebook 上都能用。Messenger 是一个人们本来就习惯的聊天场景，把 Muse 放进去，等于把它推到更多人面前。\n\n我知道这个赛道正在变得拥挤，做个人 AI agent 的创业公司越来越多，Google、Anthropic、OpenAI 也都在做面向消费者的 agent。但我的关注点还是回到那两件事：规模，以及成本效率。只要这两条曲线朝正确的方向走，我就相信这件事最终会算得过来。"
+    }
+  ],
+  "format": "daily-thinker"
+}
