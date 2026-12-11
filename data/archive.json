@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "person_name": "Jensen Huang",
+    "person_role": "英伟达创始人兼 CEO",
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "category": "AI科技",
+    "core_judgment": "我认为：英伟达应当采用端到端的合规商业模式，直接向云服务商提供完整计算机系统并保留所有权，要求披露所有最终用户并在需要时取得商务部许可，同时进行实地检查，这样就能看清每一套系统在哪里、谁在使用它。"
+  },
+  {
     "date": "2026-12-10",
     "person_name": "Mark Zuckerberg",
     "person_role": "Meta CEO",
