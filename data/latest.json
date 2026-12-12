@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T16:27:15+08:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T16:41:01+08:00",
   "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
   "sample": false,
   "stories": [
@@ -9,22 +9,15 @@
       "category": "AI科技",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "person_name": "Jensen Huang",
-      "person_role": "英伟达创始人兼 CEO",
-      "thinking_question": "如何通过改变英伟达的商业模式来防止芯片被转运到中国、从而保护美国国家安全？",
-      "core_judgment": "我认为：英伟达应当采用端到端的合规商业模式，直接向云服务商提供完整计算机系统并保留所有权，要求披露所有最终用户并在需要时取得商务部许可，同时进行实地检查，这样就能看清每一套系统在哪里、谁在使用它。",
-      "reasoning": [
-        "我认为采用端到端合规商业模式、提供完整系统而非单个部件，能让我们看清每套系统在哪里、谁在使用。",
-        "我认为保留系统所有权并要求云服务商披露所有最终用户、在需要时取得商务部许可，可以堵住转售漏洞。",
-        "我认为云服务商不能转售它并不拥有的系统。",
-        "我认为实地检查和强制非美国 neocloud 客户使用 Fleet 监控软件，能核实合规并追踪 GPU 部署后的活动。",
-        "我认为如果这些措施早就到位，英伟达本可以阻止 Megaspeed 可能发生的芯片转运。",
-        "我承认自己把个人设备带到中国是疏忽、在安全上判断不佳，但我没有看到设备被入侵的证据。"
-      ],
-      "key_quote": "A cloud provider cannot resell systems it does not own",
-      "background": "英伟达 CEO Jensen Huang 本月第三次到国会作证，在众议院情报委员会闭门简报中宣布英伟达将采用端到端合规商业模式，以回应外界对芯片可能被转运至中国的担忧。",
-      "watch_next": "看他明年一月是否应参议员 Mark Warner 的要求再次到国会作证，以及他如何回答议员关于芯片转运和他是否向 Alice Huang 透露敏感信息的追问。",
-      "thinking_status": "已生成人物思考：核心判断与原话均来自原文，原话已逐字校验。",
+      "person_name": null,
+      "person_role": null,
+      "thinking_question": null,
+      "core_judgment": null,
+      "reasoning": [],
+      "key_quote": null,
+      "background": null,
+      "watch_next": null,
+      "thinking_status": "未生成人物思考：AI 调用失败。",
       "sources": [
         {
           "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -37,8 +30,7 @@
           "caption": null,
           "credit": "图片来源：原文配图"
         }
-      ],
-      "first_person": "我这次到国会，是第三次在这个月出现，我在众议院情报委员会闭门简报的开场陈述里讲了一个我们正在做的改变。我认为英伟达在交付 AI 基础设施时，应当采用端到端的合规商业模式。具体说，我们不再只卖单个部件，而是向云服务商提供完整的计算机系统，并且在整个使用过程中保留对这些系统的所有权。云服务商必须向我们披露所有最终用户；在需要的情况下，他们要先从美国商务部取得许可，才能让这些用户使用。\n\n我之所以这么想，是因为这样做能让我们看清每一套系统在哪里、是谁在使用它。我们还会对这些计算机进行实地检查，核实云客户是否遵守我们的安全标准。另外，正如我们此前所说，所有非美国的 neocloud 客户现在都必须使用我们的 Fleet 智能软件，这是一个开源监控程序，用来追踪 GPU 部署后的活动。\n\n我认为，如果这些措施早就到位，英伟达本可以阻止 Megaspeed 可能发生的芯片转运。Megaspeed 是一家新加坡公司，美国政府怀疑它参与将先进的英伟达芯片转运到中国、规避美国的出口管制。有报道称，不允许出口到中国的 Blackwell 半导体被安装在上海一个与 Alice Huang 有关的数据中心里。但我要说清楚：尽管我和 Megaspeed 的那位高管有感情纠葛，我仍然认为我没有怀疑过 Megaspeed 在向中国转运芯片。\n\n我也承认，我把个人设备带到了中国——对一个像我这种级别的商人来说，这是个奇怪的疏忽——但我没有看到任何证据表明我的设备被入侵过。我说过，我和 Alice Huang 的婚外情是一个严重的个人错误，它也反映出我在安全方面的判断力很差；我处理自己设备的方式也是如此。我没有像英伟达这样的公司的领导者必须做的那样去保护它们。\n\n我知道这不是我最后一次上国会山。参议员 Mark Warner 已经表示，他想在明年一月再叫我去作证。像 Warner 一样，许多其他美国议员对我在芯片转运问题上知道多少、以及我是否向 Alice Huang 透露过敏感信息，仍然有疑问。上周我在参议院银行委员会公开作证时，多次表示我不记得或不知道委员会成员问题的答案，这让议员和公众观察者感到沮丧。"
+      ]
     }
   ],
   "format": "daily-thinker"

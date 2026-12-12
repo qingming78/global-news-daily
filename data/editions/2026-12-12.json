@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T16:41:01+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "person_name": null,
+      "person_role": null,
+      "thinking_question": null,
+      "core_judgment": null,
+      "reasoning": [],
+      "key_quote": null,
+      "background": null,
+      "watch_next": null,
+      "thinking_status": "未生成人物思考：AI 调用失败。",
+      "sources": [
+        {
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ]
+    }
+  ],
+  "format": "daily-thinker"
+}
