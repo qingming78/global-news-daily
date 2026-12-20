@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:31:54+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "person_name": null,
+      "person_role": null,
+      "thinking_question": null,
+      "core_judgment": null,
+      "reasoning": [],
+      "key_quote": null,
+      "background": null,
+      "watch_next": null,
+      "thinking_status": "未生成人物思考：AI 调用失败。",
+      "sources": [
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ]
+    }
+  ],
+  "format": "daily-thinker"
+}
