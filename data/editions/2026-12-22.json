@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:30:33+08:00",
+  "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
+  "sample": false,
+  "stories": [
+    {
+      "rank": 1,
+      "category": "AI科技",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in o…",
+      "person_name": null,
+      "person_role": null,
+      "thinking_question": null,
+      "core_judgment": null,
+      "reasoning": [],
+      "key_quote": null,
+      "background": null,
+      "watch_next": null,
+      "thinking_status": "未生成人物思考：AI 调用失败。",
+      "sources": [
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+          "caption": null,
+          "credit": "图片来源：原文配图"
+        }
+      ]
+    }
+  ],
+  "format": "daily-thinker"
+}
