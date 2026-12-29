@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T09:16:04+08:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:40:14+08:00",
   "note": "每天一位权威人物：每天只读一个人对一件事的深度思考，内容来自公开采访、演讲或署名文章，原话均逐字引用自原文。",
   "sample": false,
   "stories": [
     {
       "rank": 1,
       "category": "AI科技",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders loo…",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's…",
       "person_name": null,
       "person_role": null,
       "thinking_question": null,
@@ -20,13 +20,13 @@
       "thinking_status": "未生成人物思考：AI 调用失败。",
       "sources": [
         {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
         }
       ],
       "images": [
         {
-          "url": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+          "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
           "caption": null,
           "credit": "图片来源：原文配图"
         }
